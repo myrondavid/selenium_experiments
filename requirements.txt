@@ -1,0 +1,9 @@
+openai
+pandas
+openpyxl
+tqdm
+dotenv
+google-genai
+tqdm
+beautifulsoup4
+selenium

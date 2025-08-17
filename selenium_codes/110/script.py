@@ -1,0 +1,1 @@
+O elemento "Concordar e fechar" em um popup de privacidade não está presente no HTML fornecido.

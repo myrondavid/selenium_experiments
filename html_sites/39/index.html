@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Resultado da busca por  | </title>
+  <link rel="stylesheet" type="text/css" href="//s3.glbimg.com/v1/AUTH_615574ef1ce94823b4b72073ad2ece15/componentes/header_padrao-v2-2.23.5.css" media="screen">
+  <link rel="shortcut icon" href="https://s.glbimg.com/en/ho/static/globocom2012/img/favicon.png" type="image/ico">
+  <link rel="stylesheet" href="//s.glbimg.com/gl/ba/css/barra-globocom.min.css" type="text/css" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NWTRTWY1TF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-NWTRTWY1TF');
+  
+  gtag('config', 'GTM-WQBMQ52');
+  
+
+  
+  gtag('config', 'UA-296593-2');
+  
+
+
+  function getQueryVar(varName) {
+    var location = window.location.search || window.location.hash;
+    var queryStr = decodeURIComponent(location) + '&';
+    var regex = new RegExp('.*?[&\\?]' + varName + '=(.*?)&.*');
+    var val = queryStr.replace(regex, "$1");
+    return val == queryStr ? '' : val;
+  }
+
+  function trackPageviewGoogle() {
+    if (getQueryVar('preview') !== "true") {
+      gtag('event', 'page_view', {
+        'send_to': 'G-NWTRTWY1TF',
+        'page_path': '/busca'
+      });
+
+      
+      gtag('event', 'page_view', {
+        'send_to': 'GTM-WQBMQ52',
+        'page_path': '/busca'
+      });
+      
+
+      
+      gtag('event', 'page_view', {
+        'send_to': 'UA-296593-2',
+        'page_path': '/busca'
+      });
+      
+    }
+  }
+
+  function trackEventGoogle(category, action, optLabel, separator) {
+    console.log('trackEventGoogle', category, action, optLabel, separator);
+
+    var category_ab = undefined;
+    var category_ab_element = document.getElementById('ab_alternative');
+
+    if (category_ab_element) {
+      category_ab = category_ab_element.value;
+    }
+
+    if (separator === undefined) {
+      separator = '-';
+    }
+    var category_teste_ab = category + separator + category_ab;
+
+    try {
+      if (getQueryVar('preview') !== "true") {
+        gtag('event', action, {
+          'event_category': category,
+          'event_label': optLabel,
+          'send_to': 'G-NWTRTWY1TF'
+        });
+
+        
+        gtag('event', action, {
+          'event_category': category,
+          'event_label': optLabel,
+          'send_to': 'GTM-WQBMQ52'
+        });
+        
+
+        
+        gtag('event', action, {
+          'event_category': category,
+          'event_label': optLabel,
+          'send_to': 'UA-296593-2'
+        });
+        
+
+        if (category_ab) {
+          gtag('event', action, {
+            'event_category': category_teste_ab,
+            'event_label': optLabel,
+            'send_to': 'G-NWTRTWY1TF'
+          });
+
+          
+          gtag('event', action, {
+            'event_category': category_teste_ab,
+            'event_label': optLabel,
+            'send_to': 'GTM-WQBMQ52'
+          });
+          
+
+          
+          gtag('event', action, {
+            'event_category': category_teste_ab,
+            'event_label': optLabel,
+            'send_to': 'UA-296593-2'
+          });
+          
+        }
+      }
+    } catch (e) {
+      console.log(e)
+    }
+  }
+
+  trackEventGoogle('Busca - Interaction', 'page-view', 'serp', ' - ');
+</script>
+  
+  <style type="text/css" id="configuracoes">
+    #header-produto .search-header .logo {
+      margin-top: 0;
+    }
+
+    #header-produto .search-header .logo .logo-produto {
+      height: 50px;
+      margin-top: 10px;
+    }
+
+    #header-produto .search-header {
+      border-bottom: 1px solid rgb(228, 228, 228) !important;
+    }
+
+    #header-produto .fundo-cor-produto {
+      background-color: #fcfcfc !important;
+    }
+
+    #header-produto .search-header__menu-button-separator {
+      display: none;
+    }
+
+    @media (min-width: 481px) {
+      #header-produto .search-form__search-field__input {
+        border: 1px solid #ccc !important;
+        border-radius: 3px;
+      }
+    }
+
+    .PresetDateRangePicker_button,
+    .CalendarDay__selected_span:active,
+    .CalendarDay__selected_span:hover,
+    .CalendarDay__hovered_span,
+    .CalendarDay__hovered_span:hover,
+    .CalendarDay__hovered_span:active,
+    .CalendarDay__selected_span {
+      color: #0669de;
+    }
+
+    .CalendarDay__selected,
+    .CalendarDay__selected:active,
+    .CalendarDay__selected:hover,
+    .PresetDateRangePicker_button__selected {
+      background: #0669de;
+    }
+
+    .cor-produto, .product-color, .filter-product-color {
+        color: #0669de;
+    }
+
+    .cor-produto:hover, .product-color:hover {
+        color: ;
+        text-decoration: none;
+    }
+
+    .fundo-cor-produto, .product-color-background {
+        background-color: #0669de !important;
+    }
+
+    #header-produto .front:hover {
+        background-color: #0669de !important;
+    }
+
+    img.thumbnail_resultado {
+        color: #0669de;
+    }
+
+    .filters li.selected {
+        border-bottom: 2px solid #0669de;
+    }
+
+    .border-cor-produto {
+        border-color: #0669de;
+    }
+
+    .hover-cor-produto:hover {
+        color: #0669de;
+        text-decoration: none;
+    }
+
+    .is-menu-desktop #menu-container .is-hovered > .menu-item-link:link,
+    .is-menu-desktop #menu-container .is-activated > .menu-item-link,
+    .is-menu-desktop #menu-container .is-hovered > .menu-item-link {
+        color: #0669de;
+        text-decoration: none;
+        border-left-color: #0669de;
+    }
+
+    .is-menu-desktop #menu-container .menu-submenu > .is-hovered > .menu-item-link > .menu-item-title:after {
+        color: #888;
+    }
+
+    .is-menu-desktop #menu-container .menu-root > .menu-item-highlighted > .menu-item-link {
+        color: #0669de;
+    }
+
+    .is-menu-desktop .menu-submenu-title:hover {
+        text-decoration: none;
+    }
+
+    .is-menu-desktop #menu-container .menu-submenu > .is-father > .menu-item-link > .menu-item-title:after,
+    .has-not-regua.is-menu-touch #menu-container .menu-submenu > .is-father > .menu-item-link > .menu-item-title:after {
+        color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .is-hovered > .menu-item-link:link,
+    .has-not-regua.is-menu-touch #menu-container .is-hovered > .menu-item-link,
+    .has-not-regua.is-menu-touch #menu-container .menu-item-back.is-hovered {
+        color: #0669de;
+        text-decoration: none;
+        border-left-color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .is-hovered > .menu-item-link > .menu-item-title:after {
+        color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .menu-root > .menu-item-highlighted > .menu-item-link {
+        color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .menu-submenu > .menu-item-back:before {
+        color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .menu-submenu > .menu-item > .menu-item-link > .menu-item-title {
+        color: #0669de;
+    }
+
+    .has-not-regua.is-menu-touch #menu-container .menu-submenu > .is-father > .menu-item-link > .menu-item-title {
+        color: #333;
+    }
+
+    @media (max-width: 735px) {
+        header .row:after {
+            display: none;
+        }
+
+        header .col-md-2 a {
+            background-image: url("");
+        }
+    }
+
+    html.has-regua ul.filtros li.selected a {
+        color: #0669de;
+    }
+</style>
+</head>
+<body id="serp-body">
+  <header id="header-produto">
+    <div id="glbbarrawidget"></div>
+    <div class="search-header fundo-cor-produto">
+        <div id="#menu-container" class="container">
+
+            <div class="search-header__menu-area menu-area" data-analytics="S">
+                <div class="search-header__menu-button-separator"  style="display: none !important;" >
+                    <div class="search-header__menu-button menu-button">
+                        <div class="burger">
+                            <b></b>
+                            <b></b>
+                            <b></b>
+                        </div>
+                        <span class="search-header__menu-label">MENU</span>
+                    </div>
+                    <div class="search-header__separator"></div>
+                    </div>
+                <a href="https://www.globo.com" title="https://www.globo.com" class="logo">
+                    <img class="logo-produto logo-desktop" src="https://s.glbimg.com/en/ho/static/images/gcom_140x90.png">
+                    <img class="logo-produto logo-mobile" src="https://s.glbimg.com/en/ho/static/images/gcom_140x90.png">
+                    <img class="logo-produto logo-retina-desktop" src="https://s.glbimg.com/en/ho/static/images/gcom_280x180.png">
+                    <img class="logo-produto logo-retina-mobile" src="https://s.glbimg.com/en/ho/static/images/gcom_280x180.png">
+                    <span></span>
+                </a>
+            </div>
+
+            
+            <div class="search-header__menu-area-smart">
+                <div class="main-container">
+                    <div class="left-container">
+                        <div class="menu-area-smart">
+                            <div class="menu-button-smart" onclick="javascript:document.dispatchEvent(new CustomEvent('glb.mobileMenuV2.open'));">
+                                <div class="burger-smart">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="center-container">
+                        
+                        <a href="https://www.globo.com" title="https://www.globo.com" class="logo">
+                            <img class="logo-produto logo-desktop" src="https://s.glbimg.com/en/ho/static/images/gcom_140x90.png">
+                            <img class="logo-produto logo-mobile" src="https://s.glbimg.com/en/ho/static/images/gcom_140x90.png">
+                            <img class="logo-produto logo-retina-desktop" src="https://s.glbimg.com/en/ho/static/images/gcom_280x180.png">
+                            <img class="logo-produto logo-retina-mobile" src="https://s.glbimg.com/en/ho/static/images/gcom_280x180.png">
+                            <span></span>
+                        </a>
+                        
+                    </div>
+                    <div class="right-container">
+                        <svg fill="#fff" class="search-icon" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                            <path d="M0 0h24v24H0z" fill="none"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+
+        <form action="." method="GET" name="search" class="search-form">
+
+  <div class="search-form__search-field">
+    <label for="q" class="search-form__search-field__icon"></label>
+
+    <svg fill="#999" class="search-form__search-icon" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+        <path d="M0 0h24v24H0z" fill="none"></path>
+    </svg>
+
+    <input
+      placeholder="BUSCAR"
+      type="text"
+      name="q"
+      id="q"
+      tabindex="1"
+      class="search-form__search-field__input"
+      value="neymar"
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false"
+      mozactionhint="search" />
+
+    <input
+      type="text"
+      id="autocomplete-input"
+      tabindex="-1"
+      class="search-form__search-field__autocomplete" />
+
+    <span class="search-form__clean-button"></span>
+    <button type="button" class="search-form__cancel-button__smart">CANCELAR</button>
+    
+  </div>
+</form>
+    </div>
+    </div>
+</header>
+
+  
+    <div data-react-props='{"showServicesHeaderActive": true, "dateRangeFilter": {"start": null, "selected": false, "end": null, "target": "?q=neymar", "label": "DE  A "}, "species": [{"selected": true, "target": "?q=neymar", "allSpecies": true, "label": "Todos resultados"}, {"selected": false, "target": "?q=neymar&species=not%C3%ADcias", "label": "not\u00edcias"}, {"selected": false, "target": "?q=neymar&species=fotos", "label": "fotos"}, {"selected": false, "target": "?q=neymar&species=v%C3%ADdeos", "label": "v\u00eddeos"}, {"selected": false, "target": "?q=neymar&species=blogs", "label": "blogs"}], "sortFilters": [{"selected": true, "target": "?q=neymar&order=recent", "label": "Recentes"}, {"selected": false, "target": "?q=neymar&order=relevant", "label": "Relevantes"}], "dateFilters": [{"default": true, "selected": true, "target": "?q=neymar", "label": "Em qualquer data"}, {"selected": false, "target": "?q=neymar&from=now-1h", "label": "Na \u00faltima hora"}, {"selected": false, "target": "?q=neymar&from=now-1d", "label": "Nas \u00faltimas 24 horas"}, {"selected": false, "target": "?q=neymar&from=now-1w", "label": "Na \u00faltima semana"}, {"selected": false, "target": "?q=neymar&from=now-1M", "label": "No \u00faltimo m\u00eas"}, {"selected": false, "target": "?q=neymar&from=now-1y", "label": "No \u00faltimo ano"}]}' id="search-filter-component"></div>
+  
+
+  <section id="content" class="container ">
+    
+  
+  <div class="results results--" data-request-time="0.317653894424">
+    <div class="results__content">
+      <ul class="results__list">
+        <li class="widget widget--card widget--navigational" data-position="0">
+  <div class="widget--navigational__page">
+    <a href="//www.globo.com/busca/click?q=neymar&p=0&r=1752334462885&u=https%3A%2F%2Fge.globo.com%2Fatletas%2Fneymar%2F&syn=False&key=0d7e4979bd168efc0dae03c39539aff1" class="widget--navigational__title cor-produto">neymar</a>
+
+    
+      <p class="widget--navigational__publisher">atletas</p>
+    
+
+    
+      <p class="widget--navigational__description">Acompanhe as notícias do jogador brasileiro Neymar Junior no ge.globo</p>
+    
+  </div>
+
+  
+</li>
+
+        
+          <li class="widget widget--card widget--info" data-position="1">
+  <div class="widget--info__meta--card">
+    <span>Tribuna Esporte</span>
+    <span>&bull;</span>
+    <span>há 18 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=1&r=1752334462890&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13751211%2F&syn=False&key=fe8027b2500dc1edd04b45468d9bc980">
+        
+          <img src="//s04.video.glbimg.com/x216/13751211.jpg" />
+        
+        
+          <div class="widget--info__media-time">03:28</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Tribuna Esporte</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=1&r=1752334462890&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13751211%2F&syn=False&key=fe8027b2500dc1edd04b45468d9bc980">
+      <div class="widget--info__title product-color ">
+        Com gol de Neymar, Santos derrota Desportiva Ferroviária em ami...
+      </div>
+
+      
+        <p class="widget--info__description">Jogando no Espirito Santo, a equipe santista levou a melhor, derrotando os donos da casa por 3 a 1.</p>
+      
+
+      <div class="widget--info__meta">há 18 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="2">
+  <div class="widget--info__meta--card">
+    <span>Globo Esporte SP</span>
+    <span>&bull;</span>
+    <span>há 23 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=2&r=1752334462891&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fcom-neymar-santos-vence-a-desportiva-ferroviaria-es-13750109.ghtml&syn=False&key=c6e70e368e94ebdf7b2c36e49be210d5">
+        
+          <img src="//s02.video.glbimg.com/x216/13750109.jpg" />
+        
+        
+          <div class="widget--info__media-time">01:17</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Globo Esporte SP</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=2&r=1752334462892&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fcom-neymar-santos-vence-a-desportiva-ferroviaria-es-13750109.ghtml&syn=False&key=c6e70e368e94ebdf7b2c36e49be210d5">
+      <div class="widget--info__title product-color ">
+        COM NEYMAR INSPIRADO, SANTOS VENCE AMISTOSO POR 3 A 1
+      </div>
+
+      
+        <p class="widget--info__description"><span>COM <em>NEYMAR</em> INSPIRADO, SANTOS VENCE AMISTOSO POR 3 A 1</span></p>
+      
+
+      <div class="widget--info__meta">há 23 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="3">
+  <div class="widget--info__meta--card">
+    <span>O Globo</span>
+    <span>&bull;</span>
+    <span>há 5 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media " href="//www.globo.com/busca/click?q=neymar&p=3&r=1752334462893&u=https%3A%2F%2Foglobo.globo.com%2Fesportes%2Fnoticia%2F2025%2F07%2F12%2Fcamisa-10-de-neymar-esgota-apos-promocao-mas-desempenho-do-jogador-seguira-eficiencia.ghtml&syn=False&key=6c6f61291b631a77b1efc21e0cbe329d">
+        
+          <img src="//s2.glbimg.com/DfL7sVu6ljAr9A8DbJm1NghS_zw=/346x195/smart/http%3A//i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/x/A/NBvwyATySQdgHYnd9UyQ/110011587-santos-forward-10-neymar-reacts-during-the-campeonato-paulista-a1-football-match-between.jpg" />
+        
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">O Globo</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=3&r=1752334462894&u=https%3A%2F%2Foglobo.globo.com%2Fesportes%2Fnoticia%2F2025%2F07%2F12%2Fcamisa-10-de-neymar-esgota-apos-promocao-mas-desempenho-do-jogador-seguira-eficiencia.ghtml&syn=False&key=6c6f61291b631a77b1efc21e0cbe329d">
+      <div class="widget--info__title product-color ">
+        Camisa 10 de Neymar esgota após promoção, mas desempenho do jog...
+      </div>
+
+      
+        <p class="widget--info__description"><span>Ao anunciar a tão esperada renovação de <em>Neymar</em>, o Santos lançou uma promoção: 30% de desconto em camisas com o número 10...</span> — <span>... do craque. Elas esgotaram em cinco dias. <em>Neymar</em> continua sendo um craque para a torcida do clube, mas ele tem uma pergunta a responder...</span></p>
+      
+
+      <div class="widget--info__meta">há 5 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="4">
+  <div class="widget--info__meta--card">
+    <span>O Globo</span>
+    <span>&bull;</span>
+    <span>há 1 hora</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media " href="//www.globo.com/busca/click?q=neymar&p=4&r=1752334462895&u=https%3A%2F%2Foglobo.globo.com%2Fesportes%2Fnoticia%2F2025%2F07%2F12%2Fneymar-compra-replica-de-batmovel-que-custou-mais-de-r-8-milhoes-veja-detalhes.ghtml&syn=False&key=eff8a2a27ac7b4b4c482a7ede32b9c52">
+        
+          <img src="//s2.glbimg.com/KRI4m9YJRQROIewuPsGQOEEPFfY=/346x195/smart/http%3A//i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/4/h/BYxVnAQsGcK3pw8Sbi6g/ney3.png" />
+        
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">O Globo</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=4&r=1752334462895&u=https%3A%2F%2Foglobo.globo.com%2Fesportes%2Fnoticia%2F2025%2F07%2F12%2Fneymar-compra-replica-de-batmovel-que-custou-mais-de-r-8-milhoes-veja-detalhes.ghtml&syn=False&key=eff8a2a27ac7b4b4c482a7ede32b9c52">
+      <div class="widget--info__title product-color ">
+        Neymar compra réplica de Batmóvel que custou mais de R$ 8 milhõ...
+      </div>
+
+      
+        <p class="widget--info__description"><span>Apaixonado por Batman, <em>Neymar</em> agora tem um novo item de destaque na sua coleção de carros de luxo: uma réplica do Batmóvel...</span> — <span>... medida.
+Camisa 10 de <em>Neymar</em> esgota após promoção, mas desempenho do jogador seguirá eficiência?
+Chuteira de <em>Neymar</em> chama atenção...</span></p>
+      
+
+      <div class="widget--info__meta">há 1 hora</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="5">
+  <div class="widget--info__meta--card">
+    <span>Gazeta Meio Dia</span>
+    <span>&bull;</span>
+    <span>há 19 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=5&r=1752334462896&u=https%3A%2F%2Fg1.globo.com%2Fes%2Fespirito-santo%2Fvideos-estv-1-edicao%2Fvideo%2Fdesportiva-e-santos-fazem-amistoso-em-cariacica-com-gol-de-neymar-13751130.ghtml&syn=False&key=7ada546cfa4fd8e46ea9a6224ba3a8d6">
+        
+          <img src="//s03.video.glbimg.com/x216/13751130.jpg" />
+        
+        
+          <div class="widget--info__media-time">04:34</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Gazeta Meio Dia</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=5&r=1752334462897&u=https%3A%2F%2Fg1.globo.com%2Fes%2Fespirito-santo%2Fvideos-estv-1-edicao%2Fvideo%2Fdesportiva-e-santos-fazem-amistoso-em-cariacica-com-gol-de-neymar-13751130.ghtml&syn=False&key=7ada546cfa4fd8e46ea9a6224ba3a8d6">
+      <div class="widget--info__title product-color ">
+        Desportiva e Santos fazem amistoso em Cariacica com gol de Neym...
+      </div>
+
+      
+        <p class="widget--info__description">Assista.</p>
+      
+
+      <div class="widget--info__meta">há 19 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="6">
+  <div class="widget--info__meta--card">
+    <span>Futebol Nacional</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=6&r=1752334462897&u=https%3A%2F%2Fge.globo.com%2Ffutebol%2Fvideo%2Fbotelho-da-desportiva-da-um-chapeu-em-neymar-13748730.ghtml&syn=False&key=151932c5c0019c1c1c1af16a8bf7e6d1">
+        
+          <img src="//s03.video.glbimg.com/x216/13748730.jpg" />
+        
+        
+          <div class="widget--info__media-time">00:05</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Futebol Nacional</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=6&r=1752334462898&u=https%3A%2F%2Fge.globo.com%2Ffutebol%2Fvideo%2Fbotelho-da-desportiva-da-um-chapeu-em-neymar-13748730.ghtml&syn=False&key=151932c5c0019c1c1c1af16a8bf7e6d1">
+      <div class="widget--info__title product-color ">
+        Botelho, da Desportiva, dá um chapéu em Neymar
+      </div>
+
+      
+        <p class="widget--info__description"><span>Botelho, da Desportiva, dá um chapéu em <em>Neymar</em></span></p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="7">
+  <div class="widget--info__meta--card">
+    <span>O Globo</span>
+    <span>&bull;</span>
+    <span>há 18 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media " href="//www.globo.com/busca/click?q=neymar&p=7&r=1752334462899&u=https%3A%2F%2Foglobo.globo.com%2Fela%2Fnoticia%2F2025%2F07%2F11%2Fchuteira-de-neymar-chama-atencao-com-homenagem-aos-quatro-filhos.ghtml&syn=False&key=b7ac715477a1b4f69d2d2123134e72a4">
+        
+          <img src="//s2.glbimg.com/FUx4lUWOYjnZo0PI2YfS09rMko4=/346x195/smart/http%3A//i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/d/2/qieyYISAmiKSnrfB5mqQ/famosos-2025-07-11t102526.508-1-.jpg" />
+        
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">O Globo</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=7&r=1752334462899&u=https%3A%2F%2Foglobo.globo.com%2Fela%2Fnoticia%2F2025%2F07%2F11%2Fchuteira-de-neymar-chama-atencao-com-homenagem-aos-quatro-filhos.ghtml&syn=False&key=b7ac715477a1b4f69d2d2123134e72a4">
+      <div class="widget--info__title product-color ">
+        Chuteira de Neymar chama atenção com homenagem aos quatro filho...
+      </div>
+
+      
+        <p class="widget--info__description"><span><em>Neymar</em> Jr. entrou em campo na noite da última quinta-feira (10) com um acessório especial: uma chuteira personalizada...</span> — <span>... nova integrante da família do craque.
+Em publicação nas redes sociais, <em>Neymar</em> compartilhou imagens do calçado customizado...</span></p>
+      
+
+      <div class="widget--info__meta">há 18 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="8">
+  <div class="widget--info__meta--card">
+    <span>Globo Esporte - São Carlos/Araraquara</span>
+    <span>&bull;</span>
+    <span>há 22 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=8&r=1752334462900&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750165%2F&syn=False&key=f50cbec9b71537ef268f4c3810362b67">
+        
+          <img src="//s02.video.glbimg.com/x216/13750165.jpg" />
+        
+        
+          <div class="widget--info__media-time">02:14</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Globo Esporte - São Carlos/Araraquara</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=8&r=1752334462901&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750165%2F&syn=False&key=f50cbec9b71537ef268f4c3810362b67">
+      <div class="widget--info__title product-color ">
+        Com gol de Neymar, Santos vence jogo amistoso no Espírito Santo
+      </div>
+
+      
+        <p class="widget--info__description">Partida terminou em 3 a 1.</p>
+      
+
+      <div class="widget--info__meta">há 22 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="9">
+  <div class="widget--info__meta--card">
+    <span>Globo Esporte - Ribeirão Preto/Franca</span>
+    <span>&bull;</span>
+    <span>há 22 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=9&r=1752334462902&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750146%2F&syn=False&key=0f6f20fc607b52f6352dbe0105fd4910">
+        
+          <img src="//s03.video.glbimg.com/x216/13750146.jpg" />
+        
+        
+          <div class="widget--info__media-time">02:14</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Globo Esporte - Ribeirão Preto/Franca</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=9&r=1752334462902&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750146%2F&syn=False&key=0f6f20fc607b52f6352dbe0105fd4910">
+      <div class="widget--info__title product-color ">
+        Com gol de Neymar, Santos vence jogo amistoso no Espírito Santo
+      </div>
+
+      
+        <p class="widget--info__description">Partida terminou em 3 a 1.</p>
+      
+
+      <div class="widget--info__meta">há 22 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="10">
+  <div class="widget--info__meta--card">
+    <span>Globo Esporte - Campinas/Piracicaba</span>
+    <span>&bull;</span>
+    <span>há 23 horas</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=10&r=1752334462903&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750119%2F&syn=False&key=2ff471ce0e66c6c801d2b82d123e5c7a">
+        
+          <img src="//s04.video.glbimg.com/x216/13750119.jpg" />
+        
+        
+          <div class="widget--info__media-time">02:14</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Globo Esporte - Campinas/Piracicaba</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=10&r=1752334462903&u=https%3A%2F%2Fgloboplay.globo.com%2Fv%2F13750119%2F&syn=False&key=2ff471ce0e66c6c801d2b82d123e5c7a">
+      <div class="widget--info__title product-color ">
+        Com gol de Neymar, Santos vence jogo amistoso no Espírito Santo
+      </div>
+
+      
+        <p class="widget--info__description">Partida terminou em 3 a 1.</p>
+      
+
+      <div class="widget--info__meta">há 23 horas</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="11">
+  <div class="widget--info__meta--card">
+    <span>Abre Aspas</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=11&r=1752334462904&u=https%3A%2F%2Fge.globo.com%2Fabre-aspas%2Fvideo%2Fabre-aspas-rene-simoes-repassa-carreira-declaracoes-polemicas-e-atrito-com-neymar-13747393.ghtml&syn=False&key=46d8fdf0e523c24cc632e76391fafe1a">
+        
+          <img src="//s02.video.glbimg.com/x216/13747393.jpg" />
+        
+        
+          <div class="widget--info__media-time">15:13</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Abre Aspas</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=11&r=1752334462904&u=https%3A%2F%2Fge.globo.com%2Fabre-aspas%2Fvideo%2Fabre-aspas-rene-simoes-repassa-carreira-declaracoes-polemicas-e-atrito-com-neymar-13747393.ghtml&syn=False&key=46d8fdf0e523c24cc632e76391fafe1a">
+      <div class="widget--info__title product-color ">
+        Abre Aspas: René Simões repassa carreira, declarações polêmicas...
+      </div>
+
+      
+        <p class="widget--info__description"><span>Abre Aspas: René Simões repassa carreira, declarações polêmicas e atrito com <em>Neymar</em> </span></p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="12">
+  <div class="widget--info__meta--card">
+    <span>ge highlights</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=12&r=1752334462906&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fneymar-tira-fotos-com-jogadores-da-desportiva-ferroviaria-13748825.ghtml&syn=False&key=16f5ddbd089f437accbe4aed510c406e">
+        
+          <img src="//s02.video.glbimg.com/x216/13748825.jpg" />
+        
+        
+          <div class="widget--info__media-time">00:14</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">ge highlights</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=12&r=1752334462906&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fneymar-tira-fotos-com-jogadores-da-desportiva-ferroviaria-13748825.ghtml&syn=False&key=16f5ddbd089f437accbe4aed510c406e">
+      <div class="widget--info__title product-color ">
+        Neymar tira fotos com jogadores da Desportiva Ferroviária
+      </div>
+
+      
+        <p class="widget--info__description">Craque foi tietado pelos adversários depois do fim do jogo</p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="13">
+  <div class="widget--info__meta--card">
+    <span>ge.globo</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=13&r=1752334462907&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Frenovacao-de-neymar-e-negociacoes-o-que-aconteceu-no-santos-na-pausa-para-copa-de-clubes-13749337.ghtml&syn=False&key=1869604230edbb163df3e155c958e5d6">
+        
+          <img src="//s02.video.glbimg.com/x216/13749337.jpg" />
+        
+        
+          <div class="widget--info__media-time">02:24</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">ge.globo</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=13&r=1752334462908&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Frenovacao-de-neymar-e-negociacoes-o-que-aconteceu-no-santos-na-pausa-para-copa-de-clubes-13749337.ghtml&syn=False&key=1869604230edbb163df3e155c958e5d6">
+      <div class="widget--info__title product-color ">
+        Renovação de Neymar e negociações: o que aconteceu no Santos na...
+      </div>
+
+      
+        <p class="widget--info__description"><span>Renovação de <em>Neymar</em> e negociações: o que aconteceu no Santos na pausa para Copa de Clubes</span></p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="14">
+  <div class="widget--info__meta--card">
+    <span>ge.globo</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=14&r=1752334462908&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fneymar-deixa-banco-de-reservas-escoltado-em-jogo-contra-a-desportiva-13748838.ghtml&syn=False&key=6a589ded44bc017d0a49e9a5c8700c5e">
+        
+          <img src="//s03.video.glbimg.com/x216/13748838.jpg" />
+        
+        
+          <div class="widget--info__media-time">00:47</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">ge.globo</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=14&r=1752334462909&u=https%3A%2F%2Fge.globo.com%2Fvideo%2Fneymar-deixa-banco-de-reservas-escoltado-em-jogo-contra-a-desportiva-13748838.ghtml&syn=False&key=6a589ded44bc017d0a49e9a5c8700c5e">
+      <div class="widget--info__title product-color ">
+        Neymar deixa banco de reservas escoltado em jogo contra a Despo...
+      </div>
+
+      
+        <p class="widget--info__description"><span><em>Neymar</em> deixa banco de reservas escoltado em jogo contra a Desportiva</span></p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+          <li class="widget widget--card widget--info" data-position="15">
+  <div class="widget--info__meta--card">
+    <span>Futebol Nacional</span>
+    <span>&bull;</span>
+    <span>há 1 dia</span>
+  </div>
+
+  
+    <div class="widget--info__media-container ">
+      <a class="widget--info__media widget--info__media--video" href="//www.globo.com/busca/click?q=neymar&p=15&r=1752334462910&u=https%3A%2F%2Fge.globo.com%2Ffutebol%2Fvideo%2Faos-44-min-do-1o-tempo-cobranca-de-falta-de-neymar-13748733.ghtml&syn=False&key=a1750e593fc75fa7088f225a175de2de">
+        
+          <img src="//s02.video.glbimg.com/x216/13748733.jpg" />
+        
+        
+          <div class="widget--info__media-time">00:06</div>
+        
+      </a>
+    </div>
+  
+
+  
+
+  <div class="widget--info__text-container">
+    
+      <div class="widget--info__header">Futebol Nacional</div>
+    
+
+    <a href="//www.globo.com/busca/click?q=neymar&p=15&r=1752334462910&u=https%3A%2F%2Fge.globo.com%2Ffutebol%2Fvideo%2Faos-44-min-do-1o-tempo-cobranca-de-falta-de-neymar-13748733.ghtml&syn=False&key=a1750e593fc75fa7088f225a175de2de">
+      <div class="widget--info__title product-color ">
+        Aos 44 min do 1º tempo - Cobrança de falta de Neymar
+      </div>
+
+      
+        <p class="widget--info__description"><span>Aos 44 min do 1º tempo - Cobrança de falta de <em>Neymar</em></span></p>
+      
+
+      <div class="widget--info__meta">há 1 dia</div>
+    </a>
+  </div>
+</li>
+        
+      </ul>
+
+      
+  
+    <div class="pagination widget">
+       <a href="?q=neymar&page=2" class="fundo-cor-produto pagination__load-more">Veja mais</a>
+    </div>
+  
+
+    </div>
+  </div>
+
+
+  </section>
+
+  <footer class="footer fundo-cor-produto">
+  <div class="container" id="glb-rodape">
+    <span>© Copyright 2025 Globo Comunicação e Participações S.A. <a href="http://www.globo.com/privacidade.html">Política de Privacidade</a></span>
+    <ul class="footer__options">
+      <li><a href="https://login.globo.com/login/464">central globo.com</a></li>
+      <li><a href="https://meuperfil.globo.com/perfil/home">assine a globo.com</a></li>
+      <li><a href="http://anuncie.globo.com/redeglobo/">anuncie conosco</a></li>
+    </ul>
+  </div>
+</footer>
+
+  
+
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" charset="utf-8"></script>
+  <script type="text/javascript" src="//s3.glbimg.com/v1/AUTH_615574ef1ce94823b4b72073ad2ece15/header_padrao-v2/js/busca-debug-2.23.5.js" charset="utf-8"></script>
+
+  
+    <script type="text/javascript" src="//s3.glbimg.com/v1/AUTH_615574ef1ce94823b4b72073ad2ece15/header_padrao-v2/js/SearchComponents-2.23.5.js" charset="utf-8"></script>
+  
+  <script type="text/javascript" src="https://s3.glbimg.com/v1/AUTH_da787d4f4e8d46e3ad76d5fa568fe786/globo-ab/globo-ab-v2.min.js" charset="utf-8"></script>
+  
+  
+</body>
+</html>
